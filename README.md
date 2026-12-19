@@ -10,7 +10,7 @@ Tim Pengembang & Afiliasi
 
 Tautan Terkait
 - Skematik Rangkaian (Cirkit Designer): https://app.cirkitdesigner.com/project/7092e032-3a05-40d5-91ff-28e2706c4c06
-- 
+  
 Spesifikasi Ringkas
 - Tahap 1 (Analog): Filter RC anti-aliasing (R = 10 kΩ, C = 1 µF, fc = 15,92 Hz) pada kanal S1 (PA0) dan S2 (PA1).
 - Tahap 2 (Digital, STM32F401RCT6): STIM2 ISR deterministik 100 Hz, 3 seksi biquad SOS Butterworth orde 6 (LPF 3,0 Hz, BPF 0,5–5,0 Hz, LPF 2,0 Hz), kendali pompa peristaltik (PA5), servo SG90 (PA6), buzzer (PA7), dan telemetri 10 kolom CSV via USART1 115200 bps.
