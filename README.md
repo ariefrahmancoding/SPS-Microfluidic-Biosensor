@@ -9,7 +9,7 @@ Tim Pengembang & Afiliasi
 - Institusi: Departemen Teknik Instrumentasi, Fakultas Vokasi, Institut Teknologi Sepuluh Nopember (ITS)
 
 Tautan Terkait
-- Skematik Rangkaian (Cirkit Designer):** https://app.cirkitdesigner.com/project/7092e032-3a05-40d5-91ff-28e2706c4c06
+- Skematik Rangkaian (Cirkit Designer): https://app.cirkitdesigner.com/project/7092e032-3a05-40d5-91ff-28e2706c4c06
 - 
 Spesifikasi Ringkas
 - Tahap 1 (Analog): Filter RC anti-aliasing (R = 10 kΩ, C = 1 µF, fc = 15,92 Hz) pada kanal S1 (PA0) dan S2 (PA1).
